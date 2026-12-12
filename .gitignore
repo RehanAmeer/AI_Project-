@@ -1,0 +1,25 @@
+# Python environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Cricket datasets
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# SQLite memory database
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
