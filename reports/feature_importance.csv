@@ -1,0 +1,29 @@
+Model,Feature,Importance
+Logistic Regression,recent_form_difference,0.4307773654366339
+Logistic Regression,win_percentage_difference,0.2514291100265593
+Logistic Regression,h2h_difference,0.4954834130435562
+Logistic Regression,venue_difference,0.4614826381771764
+Logistic Regression,toss_performance_difference,0.45359021324579923
+Logistic Regression,toss_advantage,0.013188318876590286
+Logistic Regression,toss_decision_advantage,0.058959421966618825
+Random Forest,recent_form_difference,0.13436462054432693
+Random Forest,win_percentage_difference,0.2535120006373738
+Random Forest,h2h_difference,0.16104903735294357
+Random Forest,venue_difference,0.19654388318316224
+Random Forest,toss_performance_difference,0.21176369043909207
+Random Forest,toss_advantage,0.02148741957041561
+Random Forest,toss_decision_advantage,0.021279348272685808
+XGBoost,recent_form_difference,0.16921879351139069
+XGBoost,win_percentage_difference,0.13829590380191803
+XGBoost,h2h_difference,0.20148581266403198
+XGBoost,venue_difference,0.23276735842227936
+XGBoost,toss_performance_difference,0.12920257449150085
+XGBoost,toss_advantage,0.06217579543590546
+XGBoost,toss_decision_advantage,0.06685369461774826
+Tuned Logistic Regression,recent_form_difference,0.42131123567071455
+Tuned Logistic Regression,win_percentage_difference,0.2679318988130939
+Tuned Logistic Regression,h2h_difference,0.489606077140353
+Tuned Logistic Regression,venue_difference,0.45596964694330555
+Tuned Logistic Regression,toss_performance_difference,0.41559173073404815
+Tuned Logistic Regression,toss_advantage,0.01294659449199687
+Tuned Logistic Regression,toss_decision_advantage,0.057946296937347916

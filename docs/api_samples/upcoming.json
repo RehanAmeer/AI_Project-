@@ -1,0 +1,1645 @@
+{
+  "applied_filters": {
+    "format": "t20i",
+    "gender": "men",
+    "team": null,
+    "series_id": null
+  },
+  "total": 22,
+  "count": 22,
+  "matches": [
+    {
+      "id": 1563762,
+      "slug": "gambia-vs-mali-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-12T00:00:00.000Z",
+      "end_date": "2026-12-12T00:00:00.000Z",
+      "start_time": "2026-12-12T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-1st-t20i-1563762/live-cricket-score"
+    },
+    {
+      "id": 1525668,
+      "slug": "south-africa-vs-bangladesh-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-12T00:00:00.000Z",
+      "end_date": "2026-12-12T00:00:00.000Z",
+      "start_time": "2026-12-12T16:00:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1525637,
+        "name": "Bangladesh tour of South Africa",
+        "slug": "bangladesh-in-south-africa-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-15T00:00:00.000Z",
+        "end_date": "2026-12-11T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637"
+      },
+      "ground": {
+        "id": 59039,
+        "name": "Willowmoore Park, Benoni",
+        "town": "Benoni",
+        "country": "South Africa"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 3,
+            "name": "South Africa",
+            "abbreviation": "SA",
+            "slug": "south-africa",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/382700/382733.png",
+            "url": "https://www.espncricinfo.com/team/south-africa-3"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 25,
+            "name": "Bangladesh",
+            "abbreviation": "BAN",
+            "slug": "bangladesh",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/341400/341456.png",
+            "url": "https://www.espncricinfo.com/team/bangladesh-25"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-t20i-1525668/live-cricket-score"
+    },
+    {
+      "id": 1565672,
+      "slug": "indonesia-vs-cambodia-4th-t20i",
+      "title": "4th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-13T00:00:00.000Z",
+      "end_date": "2026-12-13T00:00:00.000Z",
+      "start_time": "2026-12-13T01:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565658,
+        "name": "Cambodia tour of Indonesia",
+        "slug": "cambodia-in-indonesia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-10T00:00:00.000Z",
+        "end_date": "2026-12-14T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658"
+      },
+      "ground": {
+        "id": 1179866,
+        "name": "Udayana Cricket Ground",
+        "town": "Bali",
+        "country": "Indonesia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 91,
+            "name": "Indonesia",
+            "abbreviation": "INA",
+            "slug": "indonesia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313187.logo.png",
+            "url": "https://www.espncricinfo.com/team/indonesia-91"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 68,
+            "name": "Cambodia",
+            "abbreviation": "CAM",
+            "slug": "cambodia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/352600/352691.png",
+            "url": "https://www.espncricinfo.com/team/cambodia-68"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658/indonesia-vs-cambodia-4th-t20i-1565672/live-cricket-score"
+    },
+    {
+      "id": 1565454,
+      "slug": "tba-vs-tba-4th-place-play-off",
+      "title": "4th place play-off",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-13T00:00:00.000Z",
+      "end_date": "2026-12-13T00:00:00.000Z",
+      "start_time": "2026-12-13T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/tba-vs-tba-4th-place-play-off-1565454/live-cricket-score"
+    },
+    {
+      "id": 1564830,
+      "slug": "singapore-vs-uzbekistan-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-13T00:00:00.000Z",
+      "end_date": "2026-12-13T00:00:00.000Z",
+      "start_time": "2026-12-13T10:00:00.000Z",
+      "day_night": "daynight",
+      "season": "2026/27",
+      "series": {
+        "id": 1564826,
+        "name": "Uzbekistan tour of Singapore",
+        "slug": "uzbekistan-in-singapore-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-09T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826"
+      },
+      "ground": {
+        "id": 1453993,
+        "name": "Singapore National Cricket Ground",
+        "town": "Singapore",
+        "country": "Singapore"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 23,
+            "name": "Singapore",
+            "abbreviation": "SGP",
+            "slug": "singapore",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/390500/390512.png",
+            "url": "https://www.espncricinfo.com/team/singapore-23"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 1541779,
+            "name": "Uzbekistan",
+            "abbreviation": "UZB",
+            "slug": "uzbekistan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/418700/418778.png",
+            "url": "https://www.espncricinfo.com/team/uzbekistan-1541779"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826/singapore-vs-uzbekistan-3rd-t20i-1564830/live-cricket-score"
+    },
+    {
+      "id": 1563763,
+      "slug": "gambia-vs-mali-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-13T00:00:00.000Z",
+      "end_date": "2026-12-13T00:00:00.000Z",
+      "start_time": "2026-12-13T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-2nd-t20i-1563763/live-cricket-score"
+    },
+    {
+      "id": 1525669,
+      "slug": "south-africa-vs-bangladesh-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-13T00:00:00.000Z",
+      "end_date": "2026-12-13T00:00:00.000Z",
+      "start_time": "2026-12-13T16:00:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1525637,
+        "name": "Bangladesh tour of South Africa",
+        "slug": "bangladesh-in-south-africa-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-15T00:00:00.000Z",
+        "end_date": "2026-12-11T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637"
+      },
+      "ground": {
+        "id": 59079,
+        "name": "SuperSport Park, Centurion",
+        "town": "Centurion",
+        "country": "South Africa"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 3,
+            "name": "South Africa",
+            "abbreviation": "SA",
+            "slug": "south-africa",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/382700/382733.png",
+            "url": "https://www.espncricinfo.com/team/south-africa-3"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 25,
+            "name": "Bangladesh",
+            "abbreviation": "BAN",
+            "slug": "bangladesh",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/341400/341456.png",
+            "url": "https://www.espncricinfo.com/team/bangladesh-25"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-t20i-1525669/live-cricket-score"
+    },
+    {
+      "id": 1565673,
+      "slug": "indonesia-vs-cambodia-5th-t20i",
+      "title": "5th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-14T00:00:00.000Z",
+      "end_date": "2026-12-14T00:00:00.000Z",
+      "start_time": "2026-12-14T01:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565658,
+        "name": "Cambodia tour of Indonesia",
+        "slug": "cambodia-in-indonesia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-10T00:00:00.000Z",
+        "end_date": "2026-12-14T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658"
+      },
+      "ground": {
+        "id": 1179866,
+        "name": "Udayana Cricket Ground",
+        "town": "Bali",
+        "country": "Indonesia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 91,
+            "name": "Indonesia",
+            "abbreviation": "INA",
+            "slug": "indonesia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313187.logo.png",
+            "url": "https://www.espncricinfo.com/team/indonesia-91"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 68,
+            "name": "Cambodia",
+            "abbreviation": "CAM",
+            "slug": "cambodia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/352600/352691.png",
+            "url": "https://www.espncricinfo.com/team/cambodia-68"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658/indonesia-vs-cambodia-5th-t20i-1565673/live-cricket-score"
+    },
+    {
+      "id": 1565661,
+      "slug": "bhutan-vs-maldives-1st-match",
+      "title": "1st Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-15T00:00:00.000Z",
+      "end_date": "2026-12-15T00:00:00.000Z",
+      "start_time": "2026-12-15T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-maldives-1st-match-1565661/live-cricket-score"
+    },
+    {
+      "id": 1565662,
+      "slug": "bhutan-vs-bahrain-2nd-match",
+      "title": "2nd Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-15T00:00:00.000Z",
+      "end_date": "2026-12-15T00:00:00.000Z",
+      "start_time": "2026-12-15T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 57,
+            "name": "Bahrain",
+            "abbreviation": "BHR",
+            "slug": "bahrain",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/383900/383965.png",
+            "url": "https://www.espncricinfo.com/team/bahrain-57"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-bahrain-2nd-match-1565662/live-cricket-score"
+    },
+    {
+      "id": 1563764,
+      "slug": "gambia-vs-mali-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-15T00:00:00.000Z",
+      "end_date": "2026-12-15T00:00:00.000Z",
+      "start_time": "2026-12-15T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-3rd-t20i-1563764/live-cricket-score"
+    },
+    {
+      "id": 1565663,
+      "slug": "bhutan-vs-maldives-3rd-match",
+      "title": "3rd Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-16T00:00:00.000Z",
+      "end_date": "2026-12-16T00:00:00.000Z",
+      "start_time": "2026-12-16T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-maldives-3rd-match-1565663/live-cricket-score"
+    },
+    {
+      "id": 1565664,
+      "slug": "bhutan-vs-bahrain-4th-match",
+      "title": "4th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-16T00:00:00.000Z",
+      "end_date": "2026-12-16T00:00:00.000Z",
+      "start_time": "2026-12-16T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 57,
+            "name": "Bahrain",
+            "abbreviation": "BHR",
+            "slug": "bahrain",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/383900/383965.png",
+            "url": "https://www.espncricinfo.com/team/bahrain-57"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-bahrain-4th-match-1565664/live-cricket-score"
+    },
+    {
+      "id": 1563765,
+      "slug": "gambia-vs-mali-4th-t20i",
+      "title": "4th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-16T00:00:00.000Z",
+      "end_date": "2026-12-16T00:00:00.000Z",
+      "start_time": "2026-12-16T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-4th-t20i-1563765/live-cricket-score"
+    },
+    {
+      "id": 1563766,
+      "slug": "gambia-vs-mali-5th-t20i",
+      "title": "5th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-17T00:00:00.000Z",
+      "end_date": "2026-12-17T00:00:00.000Z",
+      "start_time": "2026-12-17T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-5th-t20i-1563766/live-cricket-score"
+    },
+    {
+      "id": 1565665,
+      "slug": "bhutan-vs-maldives-5th-match",
+      "title": "5th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-18T00:00:00.000Z",
+      "end_date": "2026-12-18T00:00:00.000Z",
+      "start_time": "2026-12-18T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-maldives-5th-match-1565665/live-cricket-score"
+    },
+    {
+      "id": 1565666,
+      "slug": "bhutan-vs-maldives-6th-match",
+      "title": "6th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-18T00:00:00.000Z",
+      "end_date": "2026-12-18T00:00:00.000Z",
+      "start_time": "2026-12-18T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/bhutan-vs-maldives-6th-match-1565666/live-cricket-score"
+    },
+    {
+      "id": 1565667,
+      "slug": "tba-vs-tba-3rd-place-play-off",
+      "title": "3rd Place play-off",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-19T00:00:00.000Z",
+      "end_date": "2026-12-19T00:00:00.000Z",
+      "start_time": "2026-12-19T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/tba-vs-tba-3rd-place-play-off-1565667/live-cricket-score"
+    },
+    {
+      "id": 1565668,
+      "slug": "tba-vs-tba-final",
+      "title": "Final",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-19T00:00:00.000Z",
+      "end_date": "2026-12-19T00:00:00.000Z",
+      "start_time": "2026-12-19T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565655,
+        "name": "Bhutan Tri-Nation T20I Series",
+        "slug": "bhutan-tri-nation-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-15T00:00:00.000Z",
+        "end_date": "2026-12-19T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 0,
+            "name": "TBA",
+            "abbreviation": "TBA",
+            "slug": "tba",
+            "is_country": false,
+            "logo": null,
+            "url": null
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bhutan-tri-nation-t20i-series-2026-27-1565655/tba-vs-tba-final-1565668/live-cricket-score"
+    },
+    {
+      "id": 1529238,
+      "slug": "india-vs-sri-lanka-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-22T00:00:00.000Z",
+      "end_date": "2026-12-22T00:00:00.000Z",
+      "start_time": "2026-12-22T13:30:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1529220,
+        "name": "Sri Lanka tour of India",
+        "slug": "sri-lanka-in-india-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-13T00:00:00.000Z",
+        "end_date": "2026-12-27T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220"
+      },
+      "ground": {
+        "id": 377285,
+        "name": "Niranjan Shah Stadium, Rajkot",
+        "town": "Rajkot",
+        "country": "India"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 6,
+            "name": "India",
+            "abbreviation": "IND",
+            "slug": "india",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/381800/381895.png",
+            "url": "https://www.espncricinfo.com/team/india-6"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 8,
+            "name": "Sri Lanka",
+            "abbreviation": "SL",
+            "slug": "sri-lanka",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340000/340047.png",
+            "url": "https://www.espncricinfo.com/team/sri-lanka-8"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/live-cricket-score"
+    },
+    {
+      "id": 1529239,
+      "slug": "india-vs-sri-lanka-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-24T00:00:00.000Z",
+      "end_date": "2026-12-24T00:00:00.000Z",
+      "start_time": "2026-12-24T13:30:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1529220,
+        "name": "Sri Lanka tour of India",
+        "slug": "sri-lanka-in-india-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-13T00:00:00.000Z",
+        "end_date": "2026-12-27T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220"
+      },
+      "ground": {
+        "id": 58027,
+        "name": "Barabati Stadium, Cuttack",
+        "town": "Cuttack",
+        "country": "India"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 6,
+            "name": "India",
+            "abbreviation": "IND",
+            "slug": "india",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/381800/381895.png",
+            "url": "https://www.espncricinfo.com/team/india-6"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 8,
+            "name": "Sri Lanka",
+            "abbreviation": "SL",
+            "slug": "sri-lanka",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340000/340047.png",
+            "url": "https://www.espncricinfo.com/team/sri-lanka-8"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-cricket-score"
+    },
+    {
+      "id": 1529240,
+      "slug": "india-vs-sri-lanka-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-27T00:00:00.000Z",
+      "end_date": "2026-12-27T00:00:00.000Z",
+      "start_time": "2026-12-27T13:30:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1529220,
+        "name": "Sri Lanka tour of India",
+        "slug": "sri-lanka-in-india-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-13T00:00:00.000Z",
+        "end_date": "2026-12-27T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220"
+      },
+      "ground": {
+        "id": 545380,
+        "name": "Maharashtra Cricket Association Stadium, Pune",
+        "town": "Pune",
+        "country": "India"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 6,
+            "name": "India",
+            "abbreviation": "IND",
+            "slug": "india",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/381800/381895.png",
+            "url": "https://www.espncricinfo.com/team/india-6"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 8,
+            "name": "Sri Lanka",
+            "abbreviation": "SL",
+            "slug": "sri-lanka",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340000/340047.png",
+            "url": "https://www.espncricinfo.com/team/sri-lanka-8"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-cricket-score"
+    }
+  ],
+  "offset": 0,
+  "next_offset": null,
+  "cached": false,
+  "fetched_at": "2026-12-12T05:20:30.933Z",
+  "credits_used": 2
+}

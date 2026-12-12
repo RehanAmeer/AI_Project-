@@ -1,0 +1,1246 @@
+{
+  "applied_filters": {
+    "format": "t20i",
+    "gender": "men",
+    "team": null,
+    "series_id": null
+  },
+  "total": 16,
+  "count": 16,
+  "matches": [
+    {
+      "id": 1564829,
+      "slug": "singapore-vs-uzbekistan-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "ABANDONED",
+      "status_text": "Match abandoned without a ball bowled",
+      "start_date": "2026-12-11T00:00:00.000Z",
+      "end_date": "2026-12-11T00:00:00.000Z",
+      "start_time": "2026-12-11T10:00:00.000Z",
+      "day_night": "daynight",
+      "season": "2026/27",
+      "series": {
+        "id": 1564826,
+        "name": "Uzbekistan tour of Singapore",
+        "slug": "uzbekistan-in-singapore-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-09T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826"
+      },
+      "ground": {
+        "id": 1453993,
+        "name": "Singapore National Cricket Ground",
+        "town": "Singapore",
+        "country": "Singapore"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 23,
+            "name": "Singapore",
+            "abbreviation": "SGP",
+            "slug": "singapore",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/390500/390512.png",
+            "url": "https://www.espncricinfo.com/team/singapore-23"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 1541779,
+            "name": "Uzbekistan",
+            "abbreviation": "UZB",
+            "slug": "uzbekistan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/418700/418778.png",
+            "url": "https://www.espncricinfo.com/team/uzbekistan-1541779"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": 6,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826/singapore-vs-uzbekistan-2nd-t20i-1564829/live-cricket-score"
+    },
+    {
+      "id": 1565452,
+      "slug": "bhutan-vs-thailand-elaminator-2",
+      "title": "Elaminator 2",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Bhutan won by 29 runs",
+      "start_date": "2026-12-11T00:00:00.000Z",
+      "end_date": "2026-12-11T00:00:00.000Z",
+      "start_time": "2026-12-11T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": "124",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 156,
+            "name": "Thailand",
+            "abbreviation": "THA",
+            "slug": "thailand",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313200/313217.logo.png",
+            "url": "https://www.espncricinfo.com/team/thailand-156"
+          },
+          "score": "95",
+          "score_info": "19.1/20 ov, T:125",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 61,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 19.01,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bhutan-vs-thailand-elaminator-2-1565452/live-cricket-score"
+    },
+    {
+      "id": 1565671,
+      "slug": "indonesia-vs-cambodia-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Indonesia won by 7 wickets (with 37 balls remaining)",
+      "start_date": "2026-12-11T00:00:00.000Z",
+      "end_date": "2026-12-11T00:00:00.000Z",
+      "start_time": "2026-12-11T06:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565658,
+        "name": "Cambodia tour of Indonesia",
+        "slug": "cambodia-in-indonesia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-10T00:00:00.000Z",
+        "end_date": "2026-12-14T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658"
+      },
+      "ground": {
+        "id": 1179866,
+        "name": "Udayana Cricket Ground",
+        "town": "Bali",
+        "country": "Indonesia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 68,
+            "name": "Cambodia",
+            "abbreviation": "CAM",
+            "slug": "cambodia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/352600/352691.png",
+            "url": "https://www.espncricinfo.com/team/cambodia-68"
+          },
+          "score": "106/7",
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 91,
+            "name": "Indonesia",
+            "abbreviation": "INA",
+            "slug": "indonesia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313187.logo.png",
+            "url": "https://www.espncricinfo.com/team/indonesia-91"
+          },
+          "score": "109/3",
+          "score_info": "13.5/20 ov, T:107",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 68,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 13.05,
+      "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658/indonesia-vs-cambodia-3rd-t20i-1565671/live-cricket-score"
+    },
+    {
+      "id": 1565670,
+      "slug": "indonesia-vs-cambodia-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Indonesia won by 56 runs",
+      "start_date": "2026-12-11T00:00:00.000Z",
+      "end_date": "2026-12-11T00:00:00.000Z",
+      "start_time": "2026-12-11T01:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565658,
+        "name": "Cambodia tour of Indonesia",
+        "slug": "cambodia-in-indonesia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-10T00:00:00.000Z",
+        "end_date": "2026-12-14T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658"
+      },
+      "ground": {
+        "id": 1179866,
+        "name": "Udayana Cricket Ground",
+        "town": "Bali",
+        "country": "Indonesia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 91,
+            "name": "Indonesia",
+            "abbreviation": "INA",
+            "slug": "indonesia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313187.logo.png",
+            "url": "https://www.espncricinfo.com/team/indonesia-91"
+          },
+          "score": "176/2",
+          "score_info": "17/17 ov",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 68,
+            "name": "Cambodia",
+            "abbreviation": "CAM",
+            "slug": "cambodia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/352600/352691.png",
+            "url": "https://www.espncricinfo.com/team/cambodia-68"
+          },
+          "score": "120/5",
+          "score_info": "17/17 ov, T:177",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 68,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 17,
+      "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658/indonesia-vs-cambodia-2nd-t20i-1565670/live-cricket-score"
+    },
+    {
+      "id": 1525667,
+      "slug": "south-africa-vs-bangladesh-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "South Africa won by 7 wickets (with 3 balls remaining)",
+      "start_date": "2026-12-10T00:00:00.000Z",
+      "end_date": "2026-12-10T00:00:00.000Z",
+      "start_time": "2026-12-10T16:00:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1525637,
+        "name": "Bangladesh tour of South Africa",
+        "slug": "bangladesh-in-south-africa-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-15T00:00:00.000Z",
+        "end_date": "2026-12-11T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637"
+      },
+      "ground": {
+        "id": 59135,
+        "name": "Diamond Oval, Kimberley",
+        "town": "Kimberley",
+        "country": "South Africa"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 25,
+            "name": "Bangladesh",
+            "abbreviation": "BAN",
+            "slug": "bangladesh",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/341400/341456.png",
+            "url": "https://www.espncricinfo.com/team/bangladesh-25"
+          },
+          "score": "208/4",
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 3,
+            "name": "South Africa",
+            "abbreviation": "SA",
+            "slug": "south-africa",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/382700/382733.png",
+            "url": "https://www.espncricinfo.com/team/south-africa-3"
+          },
+          "score": "214/3",
+          "score_info": "19.3/20 ov, T:209",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 3,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 19.03,
+      "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-t20i-1525667/live-cricket-score"
+    },
+    {
+      "id": 1565669,
+      "slug": "indonesia-vs-cambodia-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Indonesia won by 10 wickets (with 52 balls remaining)",
+      "start_date": "2026-12-10T00:00:00.000Z",
+      "end_date": "2026-12-10T00:00:00.000Z",
+      "start_time": "2026-12-10T01:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565658,
+        "name": "Cambodia tour of Indonesia",
+        "slug": "cambodia-in-indonesia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-10T00:00:00.000Z",
+        "end_date": "2026-12-14T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658"
+      },
+      "ground": {
+        "id": 1179866,
+        "name": "Udayana Cricket Ground",
+        "town": "Bali",
+        "country": "Indonesia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 68,
+            "name": "Cambodia",
+            "abbreviation": "CAM",
+            "slug": "cambodia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/352600/352691.png",
+            "url": "https://www.espncricinfo.com/team/cambodia-68"
+          },
+          "score": "105/6",
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 91,
+            "name": "Indonesia",
+            "abbreviation": "INA",
+            "slug": "indonesia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313187.logo.png",
+            "url": "https://www.espncricinfo.com/team/indonesia-91"
+          },
+          "score": "106/0",
+          "score_info": "11.2/20 ov, T:106",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 91,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 11.02,
+      "url": "https://www.espncricinfo.com/series/cambodia-in-indonesia-2026-27-1565658/indonesia-vs-cambodia-1st-t20i-1565669/live-cricket-score"
+    },
+    {
+      "id": 1564828,
+      "slug": "singapore-vs-uzbekistan-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Singapore won by 119 runs",
+      "start_date": "2026-12-09T00:00:00.000Z",
+      "end_date": "2026-12-09T00:00:00.000Z",
+      "start_time": "2026-12-09T10:00:00.000Z",
+      "day_night": "daynight",
+      "season": "2026/27",
+      "series": {
+        "id": 1564826,
+        "name": "Uzbekistan tour of Singapore",
+        "slug": "uzbekistan-in-singapore-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-09T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826"
+      },
+      "ground": {
+        "id": 1453993,
+        "name": "Singapore National Cricket Ground",
+        "town": "Singapore",
+        "country": "Singapore"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 23,
+            "name": "Singapore",
+            "abbreviation": "SGP",
+            "slug": "singapore",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/390500/390512.png",
+            "url": "https://www.espncricinfo.com/team/singapore-23"
+          },
+          "score": "230/4",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 1541779,
+            "name": "Uzbekistan",
+            "abbreviation": "UZB",
+            "slug": "uzbekistan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/418700/418778.png",
+            "url": "https://www.espncricinfo.com/team/uzbekistan-1541779"
+          },
+          "score": "111/7",
+          "score_info": "20 ov, T:231",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 23,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 20,
+      "url": "https://www.espncricinfo.com/series/uzbekistan-in-singapore-2026-27-1564826/singapore-vs-uzbekistan-1st-t20i-1564828/live-cricket-score"
+    },
+    {
+      "id": 1565449,
+      "slug": "bahrain-vs-thailand-9th-match",
+      "title": "9th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Bahrain won by 6 wickets (with 14 balls remaining)",
+      "start_date": "2026-12-09T00:00:00.000Z",
+      "end_date": "2026-12-09T00:00:00.000Z",
+      "start_time": "2026-12-09T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 156,
+            "name": "Thailand",
+            "abbreviation": "THA",
+            "slug": "thailand",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313200/313217.logo.png",
+            "url": "https://www.espncricinfo.com/team/thailand-156"
+          },
+          "score": "86/7",
+          "score_info": "16/16 ov",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        },
+        {
+          "team": {
+            "id": 57,
+            "name": "Bahrain",
+            "abbreviation": "BHR",
+            "slug": "bahrain",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/383900/383965.png",
+            "url": "https://www.espncricinfo.com/team/bahrain-57"
+          },
+          "score": "87/4",
+          "score_info": "13.4/16 ov, T:87",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        }
+      ],
+      "toss": {
+        "team_id": 57,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 13.05,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bahrain-vs-thailand-9th-match-1565449/live-cricket-score"
+    },
+    {
+      "id": 1565448,
+      "slug": "bhutan-vs-maldives-8th-match",
+      "title": "8th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Bhutan won by 26 runs (DLS method)",
+      "start_date": "2026-12-08T00:00:00.000Z",
+      "end_date": "2026-12-08T00:00:00.000Z",
+      "start_time": "2026-12-08T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": "181/7",
+          "score_info": "16/16 ov",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        },
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": "143/8",
+          "score_info": "15/15 ov, T:170",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        }
+      ],
+      "toss": {
+        "team_id": 113,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 15,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bhutan-vs-maldives-8th-match-1565448/live-cricket-score"
+    },
+    {
+      "id": 1565446,
+      "slug": "bhutan-vs-thailand-6th-match",
+      "title": "6th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Thailand won by 4 wickets (with 22 balls remaining)",
+      "start_date": "2026-12-07T00:00:00.000Z",
+      "end_date": "2026-12-07T00:00:00.000Z",
+      "start_time": "2026-12-07T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": "101/9",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        },
+        {
+          "team": {
+            "id": 156,
+            "name": "Thailand",
+            "abbreviation": "THA",
+            "slug": "thailand",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313200/313217.logo.png",
+            "url": "https://www.espncricinfo.com/team/thailand-156"
+          },
+          "score": "106/6",
+          "score_info": "16.2/20 ov, T:102",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        }
+      ],
+      "toss": {
+        "team_id": 156,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 16.02,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bhutan-vs-thailand-6th-match-1565446/live-cricket-score"
+    },
+    {
+      "id": 1565445,
+      "slug": "bahrain-vs-maldives-5th-match",
+      "title": "5th Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Bahrain won by 10 wickets (with 30 balls remaining)",
+      "start_date": "2026-12-07T00:00:00.000Z",
+      "end_date": "2026-12-07T00:00:00.000Z",
+      "start_time": "2026-12-07T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": "44/5",
+          "score_info": "9/9 ov",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        },
+        {
+          "team": {
+            "id": 57,
+            "name": "Bahrain",
+            "abbreviation": "BHR",
+            "slug": "bahrain",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/383900/383965.png",
+            "url": "https://www.espncricinfo.com/team/bahrain-57"
+          },
+          "score": "47/0",
+          "score_info": "4/9 ov, T:45",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        }
+      ],
+      "toss": {
+        "team_id": 113,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 4,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bahrain-vs-maldives-5th-match-1565445/live-cricket-score"
+    },
+    {
+      "id": 1565443,
+      "slug": "bhutan-vs-bahrain-3rd-match",
+      "title": "3rd Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Bahrain won by 8 wickets (with 32 balls remaining)",
+      "start_date": "2026-12-05T00:00:00.000Z",
+      "end_date": "2026-12-05T00:00:00.000Z",
+      "start_time": "2026-12-05T03:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 61,
+            "name": "Bhutan",
+            "abbreviation": "BHU",
+            "slug": "bhutan",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313171.logo.png",
+            "url": "https://www.espncricinfo.com/team/bhutan-61"
+          },
+          "score": "93",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        },
+        {
+          "team": {
+            "id": 57,
+            "name": "Bahrain",
+            "abbreviation": "BHR",
+            "slug": "bahrain",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/383900/383965.png",
+            "url": "https://www.espncricinfo.com/team/bahrain-57"
+          },
+          "score": "96/2",
+          "score_info": "14.4/20 ov, T:94",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        }
+      ],
+      "toss": {
+        "team_id": 57,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 14.04,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/bhutan-vs-bahrain-3rd-match-1565443/live-cricket-score"
+    },
+    {
+      "id": 1565442,
+      "slug": "maldives-vs-thailand-2nd-match",
+      "title": "2nd Match",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Thailand won by 6 wickets (with 47 balls remaining)",
+      "start_date": "2026-12-04T00:00:00.000Z",
+      "end_date": "2026-12-04T00:00:00.000Z",
+      "start_time": "2026-12-04T07:30:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1565435,
+        "name": "Gelephu Men's T20I Series",
+        "slug": "gelephu-men-s-t20i-series-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-04T00:00:00.000Z",
+        "end_date": "2026-12-13T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435"
+      },
+      "ground": {
+        "id": 1453446,
+        "name": "Gelephu International Cricket Ground",
+        "town": "Gelephu",
+        "country": "Bhutan"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 113,
+            "name": "Maldives",
+            "abbreviation": "MDV",
+            "slug": "maldives",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313100/313194.logo.png",
+            "url": "https://www.espncricinfo.com/team/maldives-113"
+          },
+          "score": "67",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": false,
+          "points": 0
+        },
+        {
+          "team": {
+            "id": 156,
+            "name": "Thailand",
+            "abbreviation": "THA",
+            "slug": "thailand",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313200/313217.logo.png",
+            "url": "https://www.espncricinfo.com/team/thailand-156"
+          },
+          "score": "70/4",
+          "score_info": "12.1/20 ov, T:68",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": true,
+          "points": 2
+        }
+      ],
+      "toss": {
+        "team_id": 113,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 12.02,
+      "url": "https://www.espncricinfo.com/series/gelephu-men-s-t20i-series-2026-27-1565435/maldives-vs-thailand-2nd-match-1565442/live-cricket-score"
+    },
+    {
+      "id": 1528710,
+      "slug": "australia-vs-england-5th-t20i",
+      "title": "5th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "Australia won by 33 runs",
+      "start_date": "2026-12-02T00:00:00.000Z",
+      "end_date": "2026-12-02T00:00:00.000Z",
+      "start_time": "2026-12-02T08:15:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1528677,
+        "name": "England tour of Australia",
+        "slug": "england-in-australia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-07T00:00:00.000Z",
+        "end_date": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677"
+      },
+      "ground": {
+        "id": 56370,
+        "name": "Manuka Oval, Canberra",
+        "town": "Canberra",
+        "country": "Australia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 2,
+            "name": "Australia",
+            "abbreviation": "AUS",
+            "slug": "australia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340400/340493.png",
+            "url": "https://www.espncricinfo.com/team/australia-2"
+          },
+          "score": "164",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 1,
+            "name": "England",
+            "abbreviation": "ENG",
+            "slug": "england",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/419200/419236.png",
+            "url": "https://www.espncricinfo.com/team/england-1"
+          },
+          "score": "131",
+          "score_info": "19.2/20 ov, T:165",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 2,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 19.02,
+      "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-5th-t20i-1528710/live-cricket-score"
+    },
+    {
+      "id": 1528709,
+      "slug": "australia-vs-england-4th-t20i",
+      "title": "4th T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "England won by 7 runs",
+      "start_date": "2026-11-29T00:00:00.000Z",
+      "end_date": "2026-11-29T00:00:00.000Z",
+      "start_time": "2026-11-29T08:15:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1528677,
+        "name": "England tour of Australia",
+        "slug": "england-in-australia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-07T00:00:00.000Z",
+        "end_date": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677"
+      },
+      "ground": {
+        "id": 56544,
+        "name": "Sydney Cricket Ground",
+        "town": "Sydney",
+        "country": "Australia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 1,
+            "name": "England",
+            "abbreviation": "ENG",
+            "slug": "england",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/419200/419236.png",
+            "url": "https://www.espncricinfo.com/team/england-1"
+          },
+          "score": "181/7",
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 2,
+            "name": "Australia",
+            "abbreviation": "AUS",
+            "slug": "australia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340400/340493.png",
+            "url": "https://www.espncricinfo.com/team/australia-2"
+          },
+          "score": "174/7",
+          "score_info": "20 ov, T:182",
+          "is_home": true,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 1,
+        "choice": "bat"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 19.06,
+      "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-4th-t20i-1528709/live-cricket-score"
+    },
+    {
+      "id": 1528708,
+      "slug": "australia-vs-england-3rd-t20i",
+      "title": "3rd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "POST",
+      "stage": "FINISHED",
+      "status": "RESULT",
+      "status_text": "England won by 7 wickets (with 43 balls remaining) (DLS method)",
+      "start_date": "2026-11-27T00:00:00.000Z",
+      "end_date": "2026-11-27T00:00:00.000Z",
+      "start_time": "2026-11-27T08:15:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1528677,
+        "name": "England tour of Australia",
+        "slug": "england-in-australia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-07T00:00:00.000Z",
+        "end_date": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677"
+      },
+      "ground": {
+        "id": 56336,
+        "name": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
+        "town": "Brisbane",
+        "country": "Australia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 2,
+            "name": "Australia",
+            "abbreviation": "AUS",
+            "slug": "australia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/340400/340493.png",
+            "url": "https://www.espncricinfo.com/team/australia-2"
+          },
+          "score": "108",
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": false,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 1,
+            "name": "England",
+            "abbreviation": "ENG",
+            "slug": "england",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/419200/419236.png",
+            "url": "https://www.espncricinfo.com/team/england-1"
+          },
+          "score": "93/3",
+          "score_info": "8.5/16 ov, T:93",
+          "is_home": false,
+          "is_live": false,
+          "is_winner": true,
+          "points": null
+        }
+      ],
+      "toss": {
+        "team_id": 1,
+        "choice": "bowl"
+      },
+      "result_status": 1,
+      "live_inning": 2,
+      "live_overs": 8.05,
+      "url": "https://www.espncricinfo.com/series/england-in-australia-2026-27-1528677/australia-vs-england-3rd-t20i-1528708/live-cricket-score"
+    }
+  ],
+  "offset": 0,
+  "next_offset": null,
+  "cached": false,
+  "fetched_at": "2026-12-12T05:20:34.343Z",
+  "credits_used": 2
+}

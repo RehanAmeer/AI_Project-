@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+  Team 2 Won       0.71      0.67      0.69       482
+  Team 1 Won       0.68      0.71      0.69       460
+
+    accuracy                           0.69       942
+   macro avg       0.69      0.69      0.69       942
+weighted avg       0.69      0.69      0.69       942

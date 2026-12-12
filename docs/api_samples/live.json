@@ -1,0 +1,165 @@
+{
+  "applied_filters": {
+    "format": "t20i",
+    "gender": "men",
+    "team": null,
+    "series_id": null
+  },
+  "total": 2,
+  "count": 2,
+  "matches": [
+    {
+      "id": 1563762,
+      "slug": "gambia-vs-mali-1st-t20i",
+      "title": "1st T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-12T00:00:00.000Z",
+      "end_date": "2026-12-12T00:00:00.000Z",
+      "start_time": "2026-12-12T13:00:00.000Z",
+      "day_night": "day",
+      "season": "2026/27",
+      "series": {
+        "id": 1563760,
+        "name": "Mali tour of Gambia",
+        "slug": "mali-in-gambia-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-12-12T00:00:00.000Z",
+        "end_date": "2026-12-17T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760"
+      },
+      "ground": {
+        "id": 1560110,
+        "name": "MRC Cricket Oval, Serrekunda",
+        "town": "Serrekunda",
+        "country": "Gambia"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 82,
+            "name": "Gambia",
+            "abbreviation": "GMB",
+            "slug": "gambia",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/336900/336934.png",
+            "url": "https://www.espncricinfo.com/team/gambia-82"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 218212,
+            "name": "Mali",
+            "abbreviation": "Mali",
+            "slug": "mali",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/313300/313385.logo.png",
+            "url": "https://www.espncricinfo.com/team/mali-218212"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/mali-in-gambia-2026-27-1563760/gambia-vs-mali-1st-t20i-1563762/live-cricket-score"
+    },
+    {
+      "id": 1525668,
+      "slug": "south-africa-vs-bangladesh-2nd-t20i",
+      "title": "2nd T20I",
+      "format": "T20",
+      "international_class_id": 3,
+      "general_class_id": 6,
+      "state": "PRE",
+      "stage": "SCHEDULED",
+      "status": "{{MATCH_START_TIME}}",
+      "status_text": "Match yet to begin",
+      "start_date": "2026-12-12T00:00:00.000Z",
+      "end_date": "2026-12-12T00:00:00.000Z",
+      "start_time": "2026-12-12T16:00:00.000Z",
+      "day_night": "night",
+      "season": "2026/27",
+      "series": {
+        "id": 1525637,
+        "name": "Bangladesh tour of South Africa",
+        "slug": "bangladesh-in-south-africa-2026-27",
+        "season": "2026/27",
+        "year": 2026,
+        "start_date": "2026-11-15T00:00:00.000Z",
+        "end_date": "2026-12-11T00:00:00.000Z",
+        "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637"
+      },
+      "ground": {
+        "id": 59039,
+        "name": "Willowmoore Park, Benoni",
+        "town": "Benoni",
+        "country": "South Africa"
+      },
+      "teams": [
+        {
+          "team": {
+            "id": 3,
+            "name": "South Africa",
+            "abbreviation": "SA",
+            "slug": "south-africa",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/382700/382733.png",
+            "url": "https://www.espncricinfo.com/team/south-africa-3"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": true,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        },
+        {
+          "team": {
+            "id": 25,
+            "name": "Bangladesh",
+            "abbreviation": "BAN",
+            "slug": "bangladesh",
+            "is_country": true,
+            "logo": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/341400/341456.png",
+            "url": "https://www.espncricinfo.com/team/bangladesh-25"
+          },
+          "score": null,
+          "score_info": null,
+          "is_home": false,
+          "is_live": false,
+          "is_winner": null,
+          "points": null
+        }
+      ],
+      "toss": null,
+      "result_status": null,
+      "live_inning": null,
+      "live_overs": null,
+      "url": "https://www.espncricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-t20i-1525668/live-cricket-score"
+    }
+  ],
+  "offset": 0,
+  "next_offset": null,
+  "cached": false,
+  "fetched_at": "2026-12-12T05:20:27.396Z",
+  "credits_used": 1
+}
