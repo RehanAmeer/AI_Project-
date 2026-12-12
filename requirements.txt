@@ -1,0 +1,12 @@
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+streamlit
+joblib
+fastapi
+uvicorn[standard]
+python-dotenv
+tzdata
