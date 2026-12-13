@@ -1,0 +1,100 @@
+{
+  "dataset": {
+    "match_count": 1096
+  },
+  "splits": {
+    "innings_1": {
+      "train_end_date": "2023-01-12",
+      "calibration_start_date": "2023-01-14",
+      "calibration_end_date": "2025-03-23",
+      "test_start_date": "2025-03-26",
+      "test_end_date": "2026-12-10"
+    },
+    "innings_2": {
+      "train_end_date": "2023-01-12",
+      "calibration_start_date": "2023-01-14",
+      "calibration_end_date": "2025-03-23",
+      "test_start_date": "2025-03-26",
+      "test_end_date": "2026-12-10"
+    }
+  },
+  "models": {
+    "innings_1": {
+      "overall": {
+        "count": 20607,
+        "log_loss": 0.5689199474655645,
+        "accuracy": 0.7217450380938516
+      },
+      "over_buckets": {
+        "1-5": {
+          "count": 5233,
+          "log_loss": 0.6112238557586595,
+          "accuracy": 0.7053315497802408
+        },
+        "6-10": {
+          "count": 5177,
+          "log_loss": 0.5799104776892371,
+          "accuracy": 0.7344021634151052
+        },
+        "11-15": {
+          "count": 5172,
+          "log_loss": 0.5495450240502745,
+          "accuracy": 0.7324052590873936
+        },
+        "16-20": {
+          "count": 5025,
+          "log_loss": 0.5334836841497755,
+          "accuracy": 0.7148258706467662
+        }
+      },
+      "feature_names": [
+        "runs",
+        "wickets_lost",
+        "balls_left",
+        "current_run_rate",
+        "elo_difference"
+      ],
+      "sample_count": 134160,
+      "positive_label_rate": 0.5084898628503279
+    },
+    "innings_2": {
+      "overall": {
+        "count": 18333,
+        "log_loss": 0.33720065552366474,
+        "accuracy": 0.8343969890361643
+      },
+      "over_buckets": {
+        "1-5": {
+          "count": 5258,
+          "log_loss": 0.5003257862003377,
+          "accuracy": 0.7402054012932674
+        },
+        "6-10": {
+          "count": 5187,
+          "log_loss": 0.3530891304443032,
+          "accuracy": 0.8295739348370927
+        },
+        "11-15": {
+          "count": 4772,
+          "log_loss": 0.2530849450630209,
+          "accuracy": 0.8820201173512154
+        },
+        "16-20": {
+          "count": 3116,
+          "log_loss": 0.16431064069917636,
+          "accuracy": 0.9284338896020539
+        }
+      },
+      "feature_names": [
+        "runs_needed",
+        "balls_left",
+        "wickets_left",
+        "required_run_rate",
+        "current_run_rate",
+        "elo_difference"
+      ],
+      "sample_count": 122199,
+      "positive_label_rate": 0.4723524742428334
+    }
+  }
+}

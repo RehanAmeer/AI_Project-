@@ -1,5 +1,7 @@
 import logging
 import re
+import sqlite3
+from contextlib import closing
 from datetime import datetime, timezone
 from typing import Any, Literal
 
@@ -21,9 +23,18 @@ from backend.budget import Budget
 from backend.cache import SQLiteCache, single_flight
 from backend.config import Settings
 from backend.normalize import normalize_match
+from backend.phase4 import (
+    create_phase4_tables,
+    historical_backtest,
+    pairwise_probabilities,
+    reconcile_predictions,
+    simulate_best_of_series,
+    simulate_round_robin_knockout,
+)
 from backend.prediction import predict_probabilities
 from backend.predictions import PredictionStore
 from backend.provider import ApiShProvider, SampleProvider
+from backend.replay import replay_match, replay_matches
 from backend.teams import canonical_team, filter_mens_full_member_t20is
 
 
@@ -60,6 +71,18 @@ class PredictionRequest(BaseModel):
     start_time: str | None = None
     toss_winner: str | None = None
     toss_decision: Literal["bat", "field"] | None = None
+
+
+class TournamentRequest(BaseModel):
+    teams: list[str]
+    format: Literal["round_robin_knockout", "best_of_series"]
+    series_length: int = 3
+    n_sims: int = 10000
+
+
+class ChatRequest(BaseModel):
+    thread_id: str
+    message: str
 
 
 def _parse_datetime(value: Any) -> datetime | None:
@@ -618,6 +641,34 @@ def venue_detail(venue_name: str) -> dict[str, Any] | JSONResponse:
     return _envelope(payload, _now_iso(), False, "cache")
 
 
+@app.get("/api/replay/matches", response_model=None)
+def replay_match_list(
+    team: str | None = None,
+    q: str = "",
+    limit: int = 20,
+) -> dict[str, Any] | JSONResponse:
+    try:
+        items = replay_matches(team, q, limit, ANALYTICS_DB_PATH)
+    except ValueError as error:
+        return _analytics_error(400, "invalid_team_filter", str(error))
+    except FileNotFoundError as error:
+        return _analytics_error(503, "analytics_dataset_not_built", str(error))
+    return _envelope({"items": items, "count": len(items)}, _now_iso(), False, "cache")
+
+
+@app.get("/api/replay/{match_id}", response_model=None)
+def replay_match_detail(match_id: str) -> dict[str, Any] | JSONResponse:
+    try:
+        payload = replay_match(match_id, ANALYTICS_DB_PATH)
+    except FileNotFoundError as error:
+        return _analytics_error(503, "replay_not_ready", str(error))
+    except ValueError as error:
+        return _analytics_error(503, "replay_model_invalid", str(error))
+    if payload is None:
+        return _analytics_error(404, "replay_match_not_found", "Replay match not found.")
+    return _envelope(payload, _now_iso(), False, "cache")
+
+
 @app.get("/")
 def index() -> FileResponse:
     return FileResponse(settings.static_dir / "index.html")
@@ -643,6 +694,53 @@ def status() -> dict[str, Any]:
     return _status_response()
 
 
+@app.post("/api/chat/new", response_model=None)
+def new_chat_thread() -> dict[str, Any]:
+    from src.agent import new_thread_id
+
+    return _envelope(
+        {"thread_id": new_thread_id()},
+        _now_iso(),
+        False,
+        "cache",
+    )
+
+
+@app.post("/api/chat", response_model=None)
+def chat(request: ChatRequest) -> dict[str, Any]:
+    if not request.thread_id.strip():
+        return _analytics_error(
+            400,
+            "invalid_thread",
+            "A valid thread_id is required.",
+        )
+    if not request.message.strip():
+        return _analytics_error(
+            400,
+            "empty_message",
+            "Message cannot be empty.",
+        )
+    from src.agent import invoke_agent
+
+    try:
+        payload = invoke_agent(request.message, request.thread_id)
+    except Exception as error:
+        payload = {
+            "reply": "The AI Analyst encountered an unexpected error.",
+            "tool_names": [],
+            "error": str(error),
+        }
+    return _envelope(
+        {
+            "reply": payload["reply"],
+            "tool_names": payload.get("tool_names", []),
+        },
+        _now_iso(),
+        False,
+        "cache",
+    )
+
+
 @app.get("/api/meta", response_model=None)
 def analytics_meta() -> dict[str, Any] | JSONResponse:
     try:
@@ -659,6 +757,173 @@ def analytics_meta() -> dict[str, Any] | JSONResponse:
                 note,
             ),
         )
+    return _envelope(payload, _now_iso(), False, "cache")
+
+
+@app.post("/api/simulate", response_model=None)
+def simulate_tournament(request: TournamentRequest) -> dict[str, Any] | JSONResponse:
+    if request.format == "round_robin_knockout" and not 4 <= len(request.teams) <= 12:
+        return _analytics_error(
+            400,
+            "invalid_team_count",
+            "Round-robin knockout requires between 4 and 12 teams.",
+        )
+    if request.format == "best_of_series" and len(request.teams) != 2:
+        return _analytics_error(
+            400,
+            "invalid_team_count",
+            "Best-of-series requires exactly two teams.",
+        )
+    try:
+        service = _prediction_service()
+        teams, matrix = pairwise_probabilities(
+            request.teams,
+            service.predict_match_with_features,
+            predict_probabilities,
+        )
+        if request.format == "best_of_series":
+            payload = simulate_best_of_series(
+                teams,
+                matrix,
+                request.series_length,
+                request.n_sims,
+            )
+        else:
+            payload = simulate_round_robin_knockout(
+                teams,
+                matrix,
+                request.n_sims,
+            )
+        payload["format"] = request.format
+        return _envelope(payload, _now_iso(), False, "cache")
+    except (ValueError, KeyError, AttributeError) as error:
+        return _analytics_error(400, "invalid_simulation", str(error))
+
+
+@app.post("/api/tracker/sync", response_model=None)
+def sync_tracker_results() -> dict[str, Any]:
+    entry = cache.get("feed:results")
+    if entry and (_now() - entry.fetched_at).total_seconds() < 21600:
+        payload = _load_feed("results")
+        payload["synced"] = False
+        return payload
+    payload = _load_feed("results")
+    payload["synced"] = True
+    return payload
+
+
+@app.get("/api/fixtures/cached", response_model=None)
+def cached_upcoming_fixtures() -> dict[str, Any]:
+    entry = cache.get("feed:upcoming")
+    items = entry.payload.get("items", []) if entry else []
+    predictions: dict[str, dict[str, Any]] = {}
+    if items:
+        create_phase4_tables(settings.sqlite_path)
+        with closing(sqlite3.connect(settings.sqlite_path)) as connection:
+            connection.row_factory = sqlite3.Row
+            ids = [str(item["id"]) for item in items]
+            placeholders = ",".join("?" for _ in ids)
+            if placeholders:
+                rows = connection.execute(
+                    "SELECT match_id, team1, team2, p_team1, predicted_winner "
+                    "FROM predictions WHERE match_id IN ({})".format(placeholders),
+                    ids,
+                ).fetchall()
+                predictions = {
+                    row["match_id"]: dict(row)
+                    for row in rows
+                }
+    payload_items = [
+        {
+            **item,
+            "stored_prediction": predictions.get(str(item["id"])),
+        }
+        for item in items
+        if item.get("status") == "upcoming"
+    ]
+    return _envelope(
+        {"items": payload_items, "count": len(payload_items)},
+        entry.fetched_at.isoformat(timespec="seconds") if entry else _now_iso(),
+        entry is None,
+        "cache" if entry else "cache",
+    )
+
+
+@app.get("/api/tracker", response_model=None)
+def prediction_tracker() -> dict[str, Any] | JSONResponse:
+    try:
+        create_phase4_tables(settings.sqlite_path)
+        results_payload = cache.get("feed:results")
+        cached_results = (
+            results_payload.payload.get("items", [])
+            if results_payload is not None
+            else []
+        )
+        live = reconcile_predictions(
+            settings.sqlite_path,
+            cached_results,
+        )
+        service = _prediction_service()
+        backtest = historical_backtest(
+            settings.sqlite_path,
+            service.predict_match_with_features,
+            predict_probabilities,
+        )
+    except FileNotFoundError as error:
+        return _analytics_error(503, "analytics_dataset_not_built", str(error))
+    decided = [item for item in live if item["correct"] is not None]
+    live_section = {
+        "predictions": live,
+        "total": len(live),
+        "decided": len(decided),
+        "correct": sum(int(item["correct"]) for item in decided),
+    }
+    payload = {
+        "live": live_section,
+        "backtest": backtest,
+    }
+    return _envelope(payload, _now_iso(), False, "cache")
+
+
+@app.get("/api/home", response_model=None)
+def home_dashboard() -> dict[str, Any] | JSONResponse:
+    try:
+        service = _prediction_service()
+        backtest = historical_backtest(
+            settings.sqlite_path,
+            service.predict_match_with_features,
+            predict_probabilities,
+        )
+        metadata = dataset_metadata(ANALYTICS_DB_PATH)
+    except FileNotFoundError as error:
+        return _analytics_error(503, "analytics_dataset_not_built", str(error))
+
+    live_entry = cache.get("feed:live")
+    live_items = live_entry.payload.get("items", []) if live_entry else []
+    upcoming_entry = cache.get("feed:upcoming")
+    upcoming_items = (
+        upcoming_entry.payload.get("items", []) if upcoming_entry else []
+    )
+    upcoming_items = [
+        item for item in upcoming_items
+        if item.get("status") == "upcoming"
+    ]
+    with closing(sqlite3.connect(settings.sqlite_path)) as connection:
+        prediction_count = connection.execute(
+            "SELECT COUNT(*) FROM predictions"
+        ).fetchone()[0]
+    payload = {
+        "model_accuracy": backtest["accuracy"],
+        "dataset_match_count": metadata["match_count"],
+        "live_match_count": len(live_items),
+        "live_preview": live_items[:3],
+        "predictions_tracked": prediction_count,
+        "next_3_fixtures": upcoming_items[:3],
+        "accuracy_trend": [
+            {"month": item["month"], "accuracy": item["accuracy"]}
+            for item in backtest["accuracy_by_month"][-12:]
+        ],
+    }
     return _envelope(payload, _now_iso(), False, "cache")
 
 

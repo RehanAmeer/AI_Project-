@@ -195,12 +195,17 @@ class BackendPredictionTests(unittest.TestCase):
                     side_effect=AssertionError("sample mode called the API provider"),
                 ),
             ):
-                upcoming = main.upcoming_matches()
-                response = main.predict_upcoming_match(
-                    main.PredictionRequest(
-                        match_id=upcoming["items"][0]["id"]
+                with patch.object(
+                    main,
+                    "_now",
+                    return_value=datetime(2026, 1, 1, tzinfo=timezone.utc),
+                ):
+                    upcoming = main.upcoming_matches()
+                    response = main.predict_upcoming_match(
+                        main.PredictionRequest(
+                            match_id=upcoming["items"][0]["id"]
+                        )
                     )
-                )
         self.assertEqual(response["venue_matched"], True)
         self.assertEqual(response["toss_assumption"], "averaged")
         self.assertAlmostEqual(response["p_team1"] + response["p_team2"], 1.0)

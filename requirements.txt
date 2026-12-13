@@ -10,3 +10,7 @@ fastapi
 uvicorn[standard]
 python-dotenv
 tzdata
+langchain
+langchain-groq
+langgraph
+langgraph-checkpoint-sqlite
