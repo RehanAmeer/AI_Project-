@@ -8,7 +8,7 @@ from typing import Any, Literal
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from backend.analytics import (
     compare_teams,
@@ -81,8 +81,8 @@ class TournamentRequest(BaseModel):
 
 
 class ChatRequest(BaseModel):
-    thread_id: str
-    message: str
+    thread_id: str = Field(min_length=1, max_length=128)
+    message: str = Field(min_length=1, max_length=4000)
 
 
 def _parse_datetime(value: Any) -> datetime | None:
@@ -722,14 +722,7 @@ def chat(request: ChatRequest) -> dict[str, Any]:
         )
     from src.agent import invoke_agent
 
-    try:
-        payload = invoke_agent(request.message, request.thread_id)
-    except Exception as error:
-        payload = {
-            "reply": "The AI Analyst encountered an unexpected error.",
-            "tool_names": [],
-            "error": str(error),
-        }
+    payload = invoke_agent(request.message, request.thread_id)
     return _envelope(
         {
             "reply": payload["reply"],

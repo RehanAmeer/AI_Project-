@@ -1,7 +1,16 @@
 
+import logging
+
 from langchain.tools import tool
 from src.prediction_service import df, predict_match, team_statistics
 import pandas as pd
+
+logger = logging.getLogger("cricintel.agent.tools")
+
+
+def _tool_error(label: str, error: Exception) -> str:
+    logger.warning("Agent tool %s failed: %s", label, type(error).__name__)
+    return f"{label} is unavailable due to a processing error."
 
 
 @tool
@@ -36,7 +45,7 @@ def predict_cricket_match(
         )
 
     except Exception as error:
-        return f"Prediction error: {error}"
+        return _tool_error("Prediction", error)
 
 
 @tool
@@ -88,7 +97,7 @@ def get_team_elo(team: str) -> str:
         item = payload["team1"] if payload["team1"]["name"] == team else payload["team2"]
         return f"{team}: Elo {item['current_elo']:.0f}, matches {item['matches_played']}, win rate {item['win_percentage']}%"
     except Exception as error:
-        return f"Team Elo unavailable: {error}"
+        return _tool_error("Team Elo", error)
 
 
 @tool("get_team_comparison", description="Compare Elo, form, win rate and head-to-head for two teams.")
@@ -108,7 +117,7 @@ def get_team_comparison(team1: str, team2: str) -> str:
             f"Head-to-head wins {payload['head_to_head']['team1_wins']}-{payload['head_to_head']['team2_wins']}."
         )
     except Exception as error:
-        return f"Team comparison unavailable: {error}"
+        return _tool_error("Team comparison", error)
 
 
 @tool("get_player_stats", description="Return local batting and bowling stats for a dataset player ID.")
@@ -129,7 +138,7 @@ def get_player_stats(player_id: str) -> str:
             f"bowling average {bowling['average']}."
         )
     except Exception as error:
-        return f"Player stats unavailable: {error}"
+        return _tool_error("Player stats", error)
 
 
 @tool("get_venue_stats", description="Return local match and chase statistics for a venue.")
@@ -148,14 +157,19 @@ def get_venue_stats(venue: str) -> str:
             f"toss winner win rate {payload['toss_winner_win_percentage']}%."
         )
     except Exception as error:
-        return f"Venue stats unavailable: {error}"
+        return _tool_error("Venue stats", error)
 
 
 def _cached_feed(feed):
-    from backend.main import _load_feed
+    from backend.main import cache
 
-    payload = _load_feed(feed)
-    items = payload.get("items", [])
+    entry = cache.get(f"feed:{feed}")
+    if entry is None:
+        return (
+            f"No cached {feed} matches are available. "
+            "Open the Live Match Center to refresh that feed."
+        )
+    items = entry.payload.get("items", [])
     summary = []
     for item in items[:10]:
         summary.append(
@@ -163,8 +177,9 @@ def _cached_feed(feed):
             f"{item.get('summary_text') or item.get('result_text') or item.get('start_time_display') or 'Status unavailable'}"
         )
     if not summary:
-        return "No cached matches are available."
-    return " | ".join(summary)
+        return f"No {feed} matches are present in the cached feed."
+    freshness = "stale cached data" if not entry.is_fresh() else "cached data"
+    return f"{freshness}: " + " | ".join(summary)
 
 
 @tool("get_live_scores", description="Read cached live Men's T20I scores.")
@@ -172,7 +187,7 @@ def get_live_scores() -> str:
     try:
         return _cached_feed("live")
     except Exception as error:
-        return f"Live scores unavailable: {error}"
+        return _tool_error("Live scores", error)
 
 
 @tool("get_upcoming_fixtures", description="Read cached upcoming Men's Full Member T20I fixtures.")
@@ -180,7 +195,7 @@ def get_upcoming_fixtures() -> str:
     try:
         return _cached_feed("upcoming")
     except Exception as error:
-        return f"Upcoming fixtures unavailable: {error}"
+        return _tool_error("Upcoming fixtures", error)
 
 
 @tool("get_recent_results", description="Read cached recent Men's T20I results.")
@@ -188,7 +203,7 @@ def get_recent_results() -> str:
     try:
         return _cached_feed("results")
     except Exception as error:
-        return f"Recent results unavailable: {error}"
+        return _tool_error("Recent results", error)
 
 
 @tool("predict_upcoming_match", description="Predict a manual or upcoming Full Member T20I match.")
@@ -217,7 +232,7 @@ def predict_upcoming_match(team1: str, team2: str, venue: str, start_time: str, 
             )
         return "Prediction unavailable."
     except Exception as error:
-        return f"Prediction unavailable: {error}"
+        return _tool_error("Prediction", error)
 
 
 @tool("explain_prediction", description="Explain factors from the existing match prediction model.")
@@ -247,4 +262,4 @@ def simulate_tournament(teams: str, n_sims: int = 10000) -> str:
         payload = simulate_round_robin_knockout(names, matrix, n_sims)
         return _short_json(payload)
     except Exception as error:
-        return f"Simulation unavailable: {error}"
+        return _tool_error("Tournament simulation", error)
